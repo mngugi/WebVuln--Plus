@@ -39,7 +39,7 @@ Each vulnerability is documented in a consistent format:
 
 ## 🧪 Tools & Techniques Covered
 
--`burpsuite`, `zap`, `ffuf`, `dirsearch`, `sqlmap`, `xsstrike.`
+-`burpsuite`, `zap`, `ffuf`, `dirsearch`, `sqlmap`, `xsstrike`
 - Manual testing techniques
 - Secure coding and configuration patterns
 - Source code review tips
@@ -55,7 +55,7 @@ Each vulnerability is documented in a consistent format:
    cd WebVuln-
    ```
 
-2. Browse through markdown files grouped by vulnerability ID:
+2. Browse through Markdown files grouped by vulnerability ID:
 
    ```bash
    less vulnerabilities/WEBVULN-001.md
