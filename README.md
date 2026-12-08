@@ -58,7 +58,9 @@ Each vulnerability is documented in a consistent format:
 2. Browse through Markdown files grouped by vulnerability ID:
 
    ```bash
+   
    less vulnerabilities/WEBVULN-001.md
+   
    ```
 ---
 
