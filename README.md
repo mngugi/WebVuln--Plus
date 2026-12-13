@@ -148,7 +148,7 @@ You can simulate this vulnerability using:
 ## WEBVULN-002: Cross-Site Scripting (XSS)
 
 ### 🗂️ Category
-Injection
+**Injection**
 
 ### ⚠️ Vulnerability Overview
 Cross-Site Scripting (XSS) allows attackers to inject malicious scripts into content served to other users. It can lead to session hijacking, defacement, or redirection to malicious sites.
