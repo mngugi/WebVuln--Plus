@@ -53,6 +53,7 @@ Each vulnerability is documented in a consistent format:
    ```bash
    git clone https://github.com/mngugi/WebVuln-.git
    cd WebVuln-
+   
    ```
 
 2. Browse through Markdown files grouped by vulnerability ID:
